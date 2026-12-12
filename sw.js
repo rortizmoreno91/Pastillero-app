@@ -1,5 +1,5 @@
 // Service worker de Pastillero: avisos Web Push y funcionamiento sin conexión.
-const CACHE = 'pastillero-v1';
+const CACHE = 'pastillero-v2';
 // Carpeta donde está publicada la app (termina en /), p. ej. https://usuario.github.io/pastillero-app/
 const SCOPE = self.registration.scope;
 const at = (p) => new URL(p, SCOPE).href;

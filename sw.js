@@ -1,5 +1,5 @@
-// Service worker de Pastillero: avisos Web Push y funcionamiento sin conexión.
-const CACHE = 'pastillero-v2';
+// Service worker de PastiCheck: avisos Web Push y funcionamiento sin conexión.
+const CACHE = 'pastillero-v3';
 // Carpeta donde está publicada la app (termina en /), p. ej. https://usuario.github.io/pastillero-app/
 const SCOPE = self.registration.scope;
 const at = (p) => new URL(p, SCOPE).href;
@@ -36,10 +36,10 @@ self.addEventListener('push', (e) => {
   try {
     data = e.data ? e.data.json() : {};
   } catch {
-    data = { title: 'Pastillero', body: e.data ? e.data.text() : '' };
+    data = { title: 'PastiCheck', body: e.data ? e.data.text() : '' };
   }
   e.waitUntil(
-    self.registration.showNotification(data.title || 'Pastillero', {
+    self.registration.showNotification(data.title || 'PastiCheck', {
       body: data.body || '',
       icon: at('icon-192.png'),
       badge: at('icon-192.png'),

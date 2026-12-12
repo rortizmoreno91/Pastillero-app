@@ -1,6 +1,6 @@
 {
-  "name": "Pastillero",
-  "short_name": "Pastillero",
+  "name": "PastiCheck",
+  "short_name": "PastiCheck",
   "description": "Tu pastilla, a tu hora. Con avisos, blíster y modo pareja.",
   "lang": "es",
   "start_url": "./",
